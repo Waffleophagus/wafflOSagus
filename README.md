@@ -8,6 +8,8 @@ After setup, it is recommended you update this README to describe your custom im
 
 Images: `wafflosagus-bazzite`, `wafflosagus-bluefin-dx` (from `DX.yml`), `wafflosagus-ucore`.
 
+The uCore image includes Fedora's Rust compiler, Cargo, rustfmt, and Clippy. Their versions update with the image. Cargo installs user binaries to `~/.cargo/bin`; add that directory to your shell's `PATH` if needed.
+
 To switch an existing Fedora Atomic / Universal Blue installation to a build (example uses `wafflosagus-bazzite`):
 
 - First switch to the image without signature enforcement, to get the signing keys and policies installed:
