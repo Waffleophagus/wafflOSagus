@@ -49,6 +49,10 @@ modules:
         - make
         - gcc
         - gcc-c++
+        - rust
+        - cargo
+        - rustfmt
+        - clippy
         - libgcc
         - btop
         - forgejo-cli
