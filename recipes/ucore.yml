@@ -49,6 +49,7 @@ modules:
         - make
         - gcc
         - gcc-c++
+        - clang # 23.x on Fedora 45; follows the base image's Fedora release
         - rust
         - cargo
         - rustfmt
@@ -70,6 +71,7 @@ modules:
   - type: script
     scripts:
       - install-go.sh
+      - install-ptxas.sh
   - type: kargs
     arch: x86_64
     kargs:

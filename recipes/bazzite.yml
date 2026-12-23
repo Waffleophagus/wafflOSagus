@@ -60,6 +60,7 @@ modules:
         - make
         - gcc
         - gcc-c++
+        - clang # 23.x on Fedora 45; follows the base image's Fedora release
         #- https://github.com/peteonrails/voxtype/releases/download/v0.6.5/voxtype-0.6.5-1.x86_64.rpm
         #- https://github.com/OpenWhispr/openwhispr/releases/latest/download/OpenWhispr-1.7.0-linux-x86_64.rpm
         - docker-ce
@@ -108,8 +109,6 @@ modules:
         scope: system
         install:
           - org.gnome.Loupe
-        remove:
-          - org.gnome.eog
       - notify: true
         scope: user
         install: []
@@ -117,5 +116,6 @@ modules:
   - type: script
     scripts:
       - bake-input-group.sh
+      - install-ptxas.sh
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
