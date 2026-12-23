@@ -70,8 +70,6 @@ modules:
         install:
           - org.mozilla.firefox
           - org.gnome.Loupe
-        remove:
-          - org.gnome.eog
       - notify: true
         scope: user
         install: []
