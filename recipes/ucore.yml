@@ -50,6 +50,7 @@ modules:
         - gcc
         - gcc-c++
         - clang # 23.x on Fedora 45; follows the base image's Fedora release
+        - zig # 0.16.x on Fedora 45; cross-links arm64 binaries
         - rust
         - cargo
         - rustfmt
